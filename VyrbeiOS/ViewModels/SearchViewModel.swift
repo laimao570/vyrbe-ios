@@ -23,10 +23,10 @@ final class SearchViewModel: ObservableObject {
         task = Task {
             let sources = SourceRegistry.shared.activeSources
             async let songLists = sources.concurrentMap { source in
-                try? await source.searchSongs(key)
+                try await source.searchSongs(key)
             }
             async let playlistLists = sources.concurrentMap { source in
-                try? await source.searchPlaylists(key)
+                try await source.searchPlaylists(key)
             }
             let s = await songLists
             let p = await playlistLists

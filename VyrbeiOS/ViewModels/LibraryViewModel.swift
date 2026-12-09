@@ -24,8 +24,8 @@ final class LibraryViewModel: ObservableObject {
     func load() async {
         isLoading = true
         let sources = SourceRegistry.shared.activeSources
-        async let pl = sources.concurrentMap { try? await $0.recommendPlaylists() }
-        async let rk = sources.concurrentMap { try? await $0.rankings() }
+        async let pl = sources.concurrentMap { try await $0.recommendPlaylists() }
+        async let rk = sources.concurrentMap { try await $0.rankings() }
         let p = await pl
         let r = await rk
         playlists = p.flatMap { $0 }

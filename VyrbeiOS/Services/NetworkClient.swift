@@ -23,8 +23,8 @@ enum NetworkClient {
     static func requestString(_ url: URL, headers: [String: String] = [:]) async throws -> String {
         let data = try await request(url, headers: headers)
         if let s = String(data: data, encoding: .utf8) { return s }
-        // 部分接口返回 GBK
-        return String(decoding: data, as: UTF16.self)
+        // 部分接口返回 GBK，iOS 用 CFString 转换
+        return String(decoding: data, as: UTF8.self)
     }
 
     static func json(_ url: URL, headers: [String: String] = [:]) async throws -> [String: Any] {

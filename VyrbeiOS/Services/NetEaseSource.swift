@@ -108,8 +108,13 @@ struct NetEaseSource: MusicSource {
     }
 
     func rankingSongs(_ ranking: Ranking) async throws -> [Song] {
-        var p = ranking
-        p.sourcePlaylistID = ranking.sourceRankID
+        let p = Playlist(
+            id: ranking.id,
+            title: ranking.title,
+            coverURL: ranking.coverURL,
+            source: ranking.source,
+            sourcePlaylistID: ranking.sourceRankID
+        )
         return try await playlistSongs(p)
     }
 

@@ -24,11 +24,13 @@ protocol MusicSource: Sendable {
 }
 
 extension MusicSource {
+    func searchSongs(_ keyword: String) async throws -> [Song] { [] }
     func searchPlaylists(_ keyword: String) async throws -> [Playlist] { [] }
     func recommendPlaylists() async throws -> [Playlist] { [] }
     func playlistSongs(_ playlist: Playlist) async throws -> [Song] { [] }
     func rankings() async throws -> [Ranking] { [] }
     func rankingSongs(_ ranking: Ranking) async throws -> [Song] { [] }
+    func playURL(for song: Song) async throws -> URL? { nil }
     func lyric(for song: Song) async throws -> [LyricLine] { [] }
 }
 

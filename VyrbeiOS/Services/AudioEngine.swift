@@ -106,9 +106,12 @@ final class AudioEngine: ObservableObject {
         guard let song = currentSong else { return }
         error = nil
         do {
-            guard let source = SourceRegistry.shared.source(for: song.source),
-                  let url = try await source.playURL(for: song) else {
-                error = "\(source?.name ?? "音源") 未返回播放地址"
+            guard let source = SourceRegistry.shared.source(for: song.source) else {
+                error = "音源未启用"
+                return
+            }
+            guard let url = try await source.playURL(for: song) else {
+                error = "\(source.name) 未返回播放地址"
                 return
             }
             player?.pause()

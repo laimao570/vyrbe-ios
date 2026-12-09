@@ -55,6 +55,7 @@ struct Ranking: Identifiable, Hashable, Codable, Sendable {
     var source: SourceID
     var sourceRankID: String
     var coverURL: String?
+    var sourcePlaylistID: String = ""
 
     static func == (lhs: Ranking, rhs: Ranking) -> Bool { lhs.id == rhs.id }
     func hash(into hasher: inout Hasher) { hasher.combine(id) }
