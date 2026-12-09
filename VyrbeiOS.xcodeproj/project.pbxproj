@@ -1,0 +1,329 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		/* Begin PBXBuildFile section */
+		6CAAAA919A544AF6B9145504 /* in Sources */ = {isa = PBXBuildFile; fileRef = 68F803A79DD345DF97BBE86A /* in Sources */; };
+		58DAABCEBBE646F0AE03ECE2 /* in Sources */ = {isa = PBXBuildFile; fileRef = A6871CA9BA8B4152AE31C714 /* in Sources */; };
+		8F9BDE00148C4C7DA9AFD81E /* in Sources */ = {isa = PBXBuildFile; fileRef = F13C8C33CAF84D259A01C7E4 /* in Sources */; };
+		07384FF98D4B46D38CC783E4 /* in Sources */ = {isa = PBXBuildFile; fileRef = 6B8781DCA3B8443486598E38 /* in Sources */; };
+		3DBB3416B67C4476B9A3056A /* in Sources */ = {isa = PBXBuildFile; fileRef = 15073A86ED5F43F28A5F57CE /* in Sources */; };
+		E54172F8D90B48079598F8E9 /* in Sources */ = {isa = PBXBuildFile; fileRef = E5DA21D14C6E48699242D641 /* in Sources */; };
+		790308EE62CE497E970E7029 /* in Sources */ = {isa = PBXBuildFile; fileRef = 0322E62221B14CA195492CE8 /* in Sources */; };
+		E9609576277C49489010DE95 /* in Sources */ = {isa = PBXBuildFile; fileRef = A1E97D4D8E2E49C480CD4308 /* in Sources */; };
+		5F62CE09200344BF991EB5AC /* in Sources */ = {isa = PBXBuildFile; fileRef = EA5E3983DC644ACEBDB0D3B2 /* in Sources */; };
+		9BC4BB5B57104926BD4BFD8E /* in Sources */ = {isa = PBXBuildFile; fileRef = D3EAB514214246B0A8697727 /* in Sources */; };
+		452EFC828D1C41BBAF962CB5 /* in Sources */ = {isa = PBXBuildFile; fileRef = E96BDD35F2A54291B5324C00 /* in Sources */; };
+		78B9C8FDF5064F30B8ABC88B /* in Sources */ = {isa = PBXBuildFile; fileRef = 43521881A0414E57A60F97A4 /* in Sources */; };
+		E08E970B25184BF29D2CC74E /* in Sources */ = {isa = PBXBuildFile; fileRef = 35827A7BA10E4A54A5C80F6C /* in Sources */; };
+		28FEB4FAB2E34347B88A276F /* in Sources */ = {isa = PBXBuildFile; fileRef = EDDEAF69681D4B9CB7914540 /* in Sources */; };
+		4BA24751DB61404DB19E7819 /* in Sources */ = {isa = PBXBuildFile; fileRef = 59163309D9D14C7284940806 /* in Sources */; };
+		3B8E3DE9BFF2431C8B5EBB45 /* in Sources */ = {isa = PBXBuildFile; fileRef = DA3D62FD14004FB4ABAAB425 /* in Sources */; };
+		38FF788E6B2545E8A032987B /* in Sources */ = {isa = PBXBuildFile; fileRef = 310A1227A4A746149D754794 /* in Sources */; };
+		381DADC29A0240279FEBBC67 /* in Sources */ = {isa = PBXBuildFile; fileRef = 6FDF0A7D2D7A4AD88950B401 /* in Sources */; };
+		74E21F72C3D24D40A91EADE4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 82A063921CA3447EB1D8BA90 /* Assets.xcassets */; };
+		/* End PBXBuildFile section */
+
+		/* Begin PBXFileReference section */
+		57F7A09494A14FD6BCB890D0 /* VyrbeiOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VyrbeiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		68F803A79DD345DF97BBE86A /* "Models.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models.swift"; sourceTree = "<group>"; };
+		A6871CA9BA8B4152AE31C714 /* "AudioEngine.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AudioEngine.swift"; sourceTree = "<group>"; };
+		F13C8C33CAF84D259A01C7E4 /* "KugouSource.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KugouSource.swift"; sourceTree = "<group>"; };
+		6B8781DCA3B8443486598E38 /* "MusicSource.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MusicSource.swift"; sourceTree = "<group>"; };
+		15073A86ED5F43F28A5F57CE /* "NetEaseSource.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NetEaseSource.swift"; sourceTree = "<group>"; };
+		E5DA21D14C6E48699242D641 /* "NetworkClient.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NetworkClient.swift"; sourceTree = "<group>"; };
+		0322E62221B14CA195492CE8 /* "OtherSources.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OtherSources.swift"; sourceTree = "<group>"; };
+		A1E97D4D8E2E49C480CD4308 /* "SourceRegistry.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SourceRegistry.swift"; sourceTree = "<group>"; };
+		EA5E3983DC644ACEBDB0D3B2 /* "LibraryViewModel.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LibraryViewModel.swift"; sourceTree = "<group>"; };
+		D3EAB514214246B0A8697727 /* "SearchViewModel.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchViewModel.swift"; sourceTree = "<group>"; };
+		E96BDD35F2A54291B5324C00 /* "DiscoverView.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DiscoverView.swift"; sourceTree = "<group>"; };
+		43521881A0414E57A60F97A4 /* "MoreView.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MoreView.swift"; sourceTree = "<group>"; };
+		35827A7BA10E4A54A5C80F6C /* "PlayerView.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlayerView.swift"; sourceTree = "<group>"; };
+		EDDEAF69681D4B9CB7914540 /* "PlaylistView.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PlaylistView.swift"; sourceTree = "<group>"; };
+		59163309D9D14C7284940806 /* "RankingView.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RankingView.swift"; sourceTree = "<group>"; };
+		DA3D62FD14004FB4ABAAB425 /* "RootView.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView.swift"; sourceTree = "<group>"; };
+		310A1227A4A746149D754794 /* "SearchView.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchView.swift"; sourceTree = "<group>"; };
+		6FDF0A7D2D7A4AD88950B401 /* "VyrbeiOSApp.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VyrbeiOSApp.swift"; sourceTree = "<group>"; };
+		82A063921CA3447EB1D8BA90 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B0F30C031F9A465982A93695 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		/* End PBXFileReference section */
+
+		/* Begin PBXFrameworksBuildPhase section */
+		51C4B12248C24836A85850E9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		/* End PBXFrameworksBuildPhase section */
+
+		/* Begin PBXGroup section */
+		202AE88E1BB946D59E7E0717 = {
+			isa = PBXGroup;
+			children = (
+				22A899D06E8B4B1A92884353 /* VyrbeiOS */,
+				EDAEEFD9F6A341A0A48DA395 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EDAEEFD9F6A341A0A48DA395 /* Products */ = {
+			isa = PBXGroup;
+			children = ( 57F7A09494A14FD6BCB890D0 /* VyrbeiOS.app */, );
+			name = Products;
+			sourceTree = "<group>";
+		};
+		513D51FF5B4649C091FA943E /* "Models" */ = {
+			isa = PBXGroup;
+			children = (
+				68F803A79DD345DF97BBE86A /* "Models.swift" */,
+			);
+			name = "Models";
+			sourceTree = "<group>";
+		};
+		9102B2D2CD2C4BFD8D9A1DB7 /* "Services" */ = {
+			isa = PBXGroup;
+			children = (
+				A6871CA9BA8B4152AE31C714 /* "AudioEngine.swift" */,
+				F13C8C33CAF84D259A01C7E4 /* "KugouSource.swift" */,
+				6B8781DCA3B8443486598E38 /* "MusicSource.swift" */,
+				15073A86ED5F43F28A5F57CE /* "NetEaseSource.swift" */,
+				E5DA21D14C6E48699242D641 /* "NetworkClient.swift" */,
+				0322E62221B14CA195492CE8 /* "OtherSources.swift" */,
+				A1E97D4D8E2E49C480CD4308 /* "SourceRegistry.swift" */,
+			);
+			name = "Services";
+			sourceTree = "<group>";
+		};
+		D369BAA9C15744639B29616C /* "ViewModels" */ = {
+			isa = PBXGroup;
+			children = (
+				EA5E3983DC644ACEBDB0D3B2 /* "LibraryViewModel.swift" */,
+				D3EAB514214246B0A8697727 /* "SearchViewModel.swift" */,
+			);
+			name = "ViewModels";
+			sourceTree = "<group>";
+		};
+		526E7ABBFFA3464897531D42 /* "Views" */ = {
+			isa = PBXGroup;
+			children = (
+				E96BDD35F2A54291B5324C00 /* "DiscoverView.swift" */,
+				43521881A0414E57A60F97A4 /* "MoreView.swift" */,
+				35827A7BA10E4A54A5C80F6C /* "PlayerView.swift" */,
+				EDDEAF69681D4B9CB7914540 /* "PlaylistView.swift" */,
+				59163309D9D14C7284940806 /* "RankingView.swift" */,
+				DA3D62FD14004FB4ABAAB425 /* "RootView.swift" */,
+				310A1227A4A746149D754794 /* "SearchView.swift" */,
+			);
+			name = "Views";
+			sourceTree = "<group>";
+		};
+		22A899D06E8B4B1A92884353 /* VyrbeiOS */ = {
+			isa = PBXGroup;
+			children = (
+				6FDF0A7D2D7A4AD88950B401 /* "VyrbeiOSApp.swift" */,
+				513D51FF5B4649C091FA943E /* "Models" */,
+				9102B2D2CD2C4BFD8D9A1DB7 /* "Services" */,
+				D369BAA9C15744639B29616C /* "ViewModels" */,
+				526E7ABBFFA3464897531D42 /* "Views" */,
+				B0F30C031F9A465982A93695 /* Info.plist */,
+				82A063921CA3447EB1D8BA90 /* Assets.xcassets */,
+			);
+			path = VyrbeiOS;
+			sourceTree = "<group>";
+		};
+		/* End PBXGroup section */
+
+		/* Begin PBXNativeTarget section */
+		1CD6B4ADA9D140B9BF757232 /* VyrbeiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CD995E3731C40C89039EE74 /* Build configuration list for PBXNativeTarget "VyrbeiOS" */;
+			buildPhases = (
+				816CF0F505C04138826C0303 /* Sources */,
+				51C4B12248C24836A85850E9 /* Frameworks */,
+				2E509BBFB4C94CC5B67A5541 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = VyrbeiOS;
+			productName = VyrbeiOS;
+			productReference = 57F7A09494A14FD6BCB890D0 /* VyrbeiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		/* End PBXNativeTarget section */
+
+		/* Begin PBXProject section */
+		3BE979DC0DE94DB5B855B56B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1CD6B4ADA9D140B9BF757232 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 4F7EF476B01949E6A6501C0D /* Build configuration list for PBXProject "VyrbeiOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = ( en, Base, "zh-Hans", );
+			mainGroup = 202AE88E1BB946D59E7E0717;
+			productRefGroup = EDAEEFD9F6A341A0A48DA395 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = ( 1CD6B4ADA9D140B9BF757232 /* VyrbeiOS */, );
+		};
+		/* End PBXProject section */
+
+		/* Begin PBXResourcesBuildPhase section */
+		2E509BBFB4C94CC5B67A5541 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ( 74E21F72C3D24D40A91EADE4 /* Assets.xcassets in Resources */, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		/* End PBXResourcesBuildPhase section */
+
+		/* Begin PBXSourcesBuildPhase section */
+		816CF0F505C04138826C0303 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6CAAAA919A544AF6B9145504 /* "Models.swift" in Sources */,
+				58DAABCEBBE646F0AE03ECE2 /* "AudioEngine.swift" in Sources */,
+				8F9BDE00148C4C7DA9AFD81E /* "KugouSource.swift" in Sources */,
+				07384FF98D4B46D38CC783E4 /* "MusicSource.swift" in Sources */,
+				3DBB3416B67C4476B9A3056A /* "NetEaseSource.swift" in Sources */,
+				E54172F8D90B48079598F8E9 /* "NetworkClient.swift" in Sources */,
+				790308EE62CE497E970E7029 /* "OtherSources.swift" in Sources */,
+				E9609576277C49489010DE95 /* "SourceRegistry.swift" in Sources */,
+				5F62CE09200344BF991EB5AC /* "LibraryViewModel.swift" in Sources */,
+				9BC4BB5B57104926BD4BFD8E /* "SearchViewModel.swift" in Sources */,
+				452EFC828D1C41BBAF962CB5 /* "DiscoverView.swift" in Sources */,
+				78B9C8FDF5064F30B8ABC88B /* "MoreView.swift" in Sources */,
+				E08E970B25184BF29D2CC74E /* "PlayerView.swift" in Sources */,
+				28FEB4FAB2E34347B88A276F /* "PlaylistView.swift" in Sources */,
+				4BA24751DB61404DB19E7819 /* "RankingView.swift" in Sources */,
+				3B8E3DE9BFF2431C8B5EBB45 /* "RootView.swift" in Sources */,
+				38FF788E6B2545E8A032987B /* "SearchView.swift" in Sources */,
+				381DADC29A0240279FEBBC67 /* "VyrbeiOSApp.swift" in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		/* End PBXSourcesBuildPhase section */
+
+		/* Begin XCBuildConfiguration section */
+		C341BE4A71274972910A7061 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ( "DEBUG=1", "$(inherited)", );
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA5C597C83CC465098B96C21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A2D3115DE7E44E9D8F936B76 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VyrbeiOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vyrbe.ios.rebuild;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6E00A0EBE2DA4559B68C60A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = VyrbeiOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ( "$(inherited)", "@executable_path/Frameworks", );
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.vyrbe.ios.rebuild;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		/* End XCBuildConfiguration section */
+
+		/* Begin XCConfigurationList section */
+		4F7EF476B01949E6A6501C0D /* Build configuration list for PBXProject "VyrbeiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C341BE4A71274972910A7061 /* Debug */,
+				AA5C597C83CC465098B96C21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CD995E3731C40C89039EE74 /* Build configuration list for PBXNativeTarget "VyrbeiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2D3115DE7E44E9D8F936B76 /* Debug */,
+				6E00A0EBE2DA4559B68C60A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		/* End XCConfigurationList section */
+	};
+	rootObject = 3BE979DC0DE94DB5B855B56B /* Project object */;
+}
