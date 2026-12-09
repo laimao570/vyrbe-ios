@@ -101,7 +101,7 @@ private struct ThemePicker: View {
                             }
                         }
                         .frame(width: 30, height: 30)
-                        .overlay(Circle().stroke(settings.theme == t ? .primary : .clear, lineWidth: 2))
+                        .overlay(Circle().stroke(settings.theme == t ? Color.primary : Color.clear, lineWidth: 2))
                     }
                     .buttonStyle(.plain)
                 }
