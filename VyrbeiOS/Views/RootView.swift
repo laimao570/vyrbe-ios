@@ -2,29 +2,34 @@ import SwiftUI
 
 struct RootView: View {
     @EnvironmentObject var player: AudioEngine
+    @EnvironmentObject var settings: AppSettings
     @State private var showPlayer = false
 
     var body: some View {
         TabView {
-            DiscoverView().tabItem { Label("发现", systemImage: "house.fill") }
-            SearchView().tabItem { Label("搜索", systemImage: "magnifyingglass") }
-            PlaylistView().tabItem { Label("歌单", systemImage: "music.note.list") }
-            RankingView().tabItem { Label("榜单", systemImage: "chart.bar.fill") }
-            MoreView().tabItem { Label("更多", systemImage: "ellipsis.circle") }
+            DiscoverView()
+                .tabItem { Label("发现", systemImage: "compass.fill") }
+            RankingView()
+                .tabItem { Label("榜单", systemImage: "chart.bar.fill") }
+            PlaylistView()
+                .tabItem { Label("歌单广场", systemImage: "square.grid.2x2.fill") }
+            MoreView()
+                .tabItem { Label("我的", systemImage: "person.fill") }
         }
-        .tint(.cyan)
+        .tint(settings.theme.primary)
         .safeAreaInset(edge: .bottom) {
             if player.currentSong != nil {
                 MiniPlayer { showPlayer = true }
             }
         }
-        .sheet(isPresented: $showPlayer) { PlayerView() }
+        .fullScreenCover(isPresented: $showPlayer) { PlayerView() }
     }
 }
 
-/// 底部迷你播放条
+/// 底部迷你播放条（贴近原版：封面 + 歌名 + 播放/下一首 + 进度条）
 struct MiniPlayer: View {
     @EnvironmentObject var player: AudioEngine
+    @EnvironmentObject var settings: AppSettings
     let onTap: () -> Void
 
     var body: some View {
@@ -33,32 +38,39 @@ struct MiniPlayer: View {
                 AsyncImage(url: URL(string: player.currentSong?.coverURL ?? "")) { image in
                     image.resizable().scaledToFill()
                 } placeholder: {
-                    Color.gray.opacity(0.3).overlay(Image(systemName: "music.note"))
+                    ZStack { settings.theme.primary.opacity(0.25); Image(systemName: "music.note") }
                 }
-                .frame(width: 44, height: 44).cornerRadius(8).clipped()
+                .frame(width: 46, height: 46)
+                .cornerRadius(9)
+                .clipped()
+                .shadow(color: .black.opacity(0.3), radius: 3, y: 2)
 
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(player.currentSong?.title ?? "").font(.subheadline).lineLimit(1)
-                    Text(player.currentSong?.artist ?? "").font(.caption).foregroundStyle(.secondary)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(player.currentSong?.title ?? "").font(.subheadline.weight(.medium)).lineLimit(1)
+                    Text(player.currentSong?.artist ?? "").font(.caption).foregroundStyle(.secondary).lineLimit(1)
                 }
                 Spacer()
                 Button { player.toggle() } label: {
-                    Image(systemName: player.isPlaying ? "pause.circle.fill" : "play.circle.fill")
-                        .font(.title)
+                    Image(systemName: player.isPlaying ? "pause.fill" : "play.fill")
+                        .font(.title2)
+                        .foregroundStyle(.primary)
                 }
                 .buttonStyle(.borderless)
                 Button { player.next() } label: {
-                    Image(systemName: "forward.fill").font(.title3)
-                }.buttonStyle(.borderless)
+                    Image(systemName: "forward.fill").font(.title3).foregroundStyle(.primary)
+                }
+                .buttonStyle(.borderless)
+                .padding(.trailing, 4)
             }
-            .padding(.horizontal, 14).padding(.vertical, 8)
+            .padding(.horizontal, 14).padding(.vertical, 9)
             .background(.ultraThinMaterial)
             .overlay(alignment: .bottom) {
                 GeometryReader { geo in
-                    Rectangle().fill(.cyan)
-                        .frame(width: geo.size.width * progress, height: 2)
+                    Rectangle().fill(settings.theme.primary)
+                        .frame(width: geo.size.width * progress, height: 2.5)
                 }
             }
+            .overlay(alignment: .top) { Divider() }
         }
         .buttonStyle(.plain)
     }

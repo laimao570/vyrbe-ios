@@ -26,6 +26,7 @@
 		38FF788E6B2545E8A032987B /* in Sources */ = {isa = PBXBuildFile; fileRef = 310A1227A4A746149D754794 /* in Sources */; };
 		381DADC29A0240279FEBBC67 /* in Sources */ = {isa = PBXBuildFile; fileRef = 6FDF0A7D2D7A4AD88950B401 /* in Sources */; };
 		74E21F72C3D24D40A91EADE4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 82A063921CA3447EB1D8BA90 /* Assets.xcassets */; };
+		376750872CF8483583730988 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D255BF3F25F7432A92805B34 /* Theme.swift */; };
 		/* End PBXBuildFile section */
 
 		/* Begin PBXFileReference section */
@@ -50,6 +51,7 @@
 		6FDF0A7D2D7A4AD88950B401 /* "VyrbeiOSApp.swift" */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VyrbeiOSApp.swift"; sourceTree = "<group>"; };
 		82A063921CA3447EB1D8BA90 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B0F30C031F9A465982A93695 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D255BF3F25F7432A92805B34 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		/* End PBXFileReference section */
 
 		/* Begin PBXFrameworksBuildPhase section */
@@ -135,6 +137,7 @@
 				D369BAA9C15744639B29616C /* "ViewModels" */,
 				526E7ABBFFA3464897531D42 /* "Views" */,
 				B0F30C031F9A465982A93695 /* Info.plist */,
+				D255BF3F25F7432A92805B34 /* Theme.swift */,
 				82A063921CA3447EB1D8BA90 /* Assets.xcassets */,
 			);
 			path = VyrbeiOS;
@@ -200,6 +203,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				376750872CF8483583730988 /* Theme.swift in Sources */,
 				6CAAAA919A544AF6B9145504 /* "Models.swift" in Sources */,
 				58DAABCEBBE646F0AE03ECE2 /* "AudioEngine.swift" in Sources */,
 				8F9BDE00148C4C7DA9AFD81E /* "KugouSource.swift" in Sources */,
@@ -274,6 +278,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = VyrbeiOS/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
@@ -293,6 +298,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Manual;
 				CURRENT_PROJECT_VERSION = 1;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = VyrbeiOS/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;

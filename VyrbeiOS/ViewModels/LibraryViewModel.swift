@@ -2,6 +2,8 @@ import Foundation
 
 @MainActor
 final class LibraryViewModel: ObservableObject {
+    static let shared = LibraryViewModel()
+
     @Published var playlists: [Playlist] = []
     @Published var rankings: [Ranking] = []
     @Published var isLoading = false
