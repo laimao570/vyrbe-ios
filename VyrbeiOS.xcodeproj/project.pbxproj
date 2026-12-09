@@ -83,6 +83,7 @@
 				68F803A79DD345DF97BBE86A /* "Models.swift" */,
 			);
 			name = "Models";
+			path = Models;
 			sourceTree = "<group>";
 		};
 		9102B2D2CD2C4BFD8D9A1DB7 /* "Services" */ = {
@@ -97,6 +98,7 @@
 				A1E97D4D8E2E49C480CD4308 /* "SourceRegistry.swift" */,
 			);
 			name = "Services";
+			path = Services;
 			sourceTree = "<group>";
 		};
 		D369BAA9C15744639B29616C /* "ViewModels" */ = {
@@ -106,6 +108,7 @@
 				D3EAB514214246B0A8697727 /* "SearchViewModel.swift" */,
 			);
 			name = "ViewModels";
+			path = ViewModels;
 			sourceTree = "<group>";
 		};
 		526E7ABBFFA3464897531D42 /* "Views" */ = {
@@ -120,6 +123,7 @@
 				310A1227A4A746149D754794 /* "SearchView.swift" */,
 			);
 			name = "Views";
+			path = Views;
 			sourceTree = "<group>";
 		};
 		22A899D06E8B4B1A92884353 /* VyrbeiOS */ = {
