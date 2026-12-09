@@ -4,17 +4,19 @@ name: Build Vyrbe iOS IPA (Unsigned)
 # 下载后用 Sideloadly / 爱思助手 / AltStore 等工具配合自己的 Apple ID 自签安装。
 on:
   workflow_dispatch:
+  push:
+    branches: [master]
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
       - name: Select Xcode
-        run: sudo xcode-select -s /Applications/Xcode_15.4.app/Contents/Developer
+        run: sudo xcode-select -s /Applications/Xcode_16.app/Contents/Developer 2>/dev/null || true
 
       - name: Build unsigned archive
         run: |
